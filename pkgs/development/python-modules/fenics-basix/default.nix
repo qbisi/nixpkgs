@@ -65,7 +65,7 @@ buildPythonPackage (finalAttrs: {
   ];
 
   preCheck = ''
-    cd "$NIX_BUILD_TOP/$sourceRoot/test"
+    cd ../test
   '';
 
   meta = {
